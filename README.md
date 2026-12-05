@@ -1,7 +1,7 @@
 <div align="center">
     <h1>Hi, I'm Nikolas Miguel Kiene Novo</h1>
     <p>Junior full-stack developer at ColmeIA in São Paulo, Brazil.</p>
-    <p>I work with TypeScript, Angular and Node.js on the Portal do Revendedor (reseller portal).</p>
+    <p>I work with TypeScript, Angular and Node.js.</p>
 </div>
 
 <div align="center">
@@ -15,10 +15,10 @@
 #
 
 <div align="center">
-    <h5><b><i>Niko | Kina | Zenkie</i></b></h5>
+    <h5><b><i>Zenkie</i></b></h5>
     <p>
         <sup>
-            22yo 🇧🇷 <br>
+            23yo 🇧🇷 <br>
         </sup>
     </p>
 </div>
